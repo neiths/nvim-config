@@ -176,19 +176,21 @@ Mặc định `<leader>` là phím **`Space`**. Tài liệu này khớp với c�
 
 ---
 
-## 11. Xử lý Git Conflict (git-conflict.nvim)
+## 11. Xử lý Git Conflict 3 khung (diffview.nvim)
 
-*(Các phím chọn conflict tự động kích hoạt trong buffer có dấu `<<<<<<<` / `=======` / `>>>>>>>`.)*
+*(Giao diện 3-way giống IntelliJ IDEA: cột trái `OURS` | giữa `RESULT` | phải `THEIRS` + danh sách file bên trái.)*
 
 | Phím tắt | Tác dụng |
 |---|---|
-| `<leader>gco` | Chọn **Ours** (branch hiện tại) |
-| `<leader>gct` | Chọn **Theirs** (branch incoming) |
-| `<leader>gcb` | Chọn **Both** (giữ cả hai) |
-| `<leader>gc0` | Chọn **None** (xóa cả hai) |
-| `]x` / `[x` | Nhảy tới conflict **tiếp theo** / **trước đó** |
-| `<leader>gcq` | Liệt kê tất cả conflict vào Quickfix (`:GitConflictListQf`) |
-| `<leader>gcr` | Quét lại conflict trong buffer (`:GitConflictRefresh`) |
+| `<leader>gv` | Mở Diffview (`:DiffviewOpen`) — tự vào chế độ 3-way nếu đang có conflict |
+| `<leader>gV` | Đóng Diffview (`:DiffviewClose`) |
+| `<leader>gH` | Xem lịch sử Git của file hiện tại (`:DiffviewFileHistory %`) |
+| `]x` / `[x` *(trong Diffview)* | Nhảy tới conflict **tiếp theo** / **trước đó** |
+| `<leader>co` / `<leader>ct` | Chọn **OURS** (trái) / **THEIRS** (phải) cho conflict hiện tại |
+| `<leader>ca` / `<leader>cb` | Giữ **cả hai** (`all`) / chọn **BASE** |
+| `dx` | Xóa vùng conflict hiện tại |
+| `<leader>cO` / `<leader>cT` / `<leader>cA` | Chọn OURS / THEIRS / ALL cho **toàn bộ file** |
+| `g?` *(trong Diffview)* | Xem đầy đủ phím tắt của Diffview |
 
 ---
 
